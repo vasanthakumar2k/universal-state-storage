@@ -8,13 +8,39 @@
 
 ## Contents
 
-[Install](#install) · [How to use it](#how-to-use-it-two-files) · [Save data on the device (persist)](#save-data-on-the-device-persist) · [Web](#web) · [Android and iOS](#android-and-ios-react-native) · [Persist options](#persist-options) · [Listen to one property](#listen-to-only-one-property) · [API](#api) · [TypeScript](#typescript) · [Good to know](#good-to-know)
+[Install](#install) · [Version support](#version-support) · [How to use it](#how-to-use-it-two-files) · [Save data on the device (persist)](#save-data-on-the-device-persist) · [Web](#web) · [Android and iOS](#android-and-ios-react-native) · [Persist options](#persist-options) · [Listen to one property](#listen-to-only-one-property) · [API](#api) · [TypeScript](#typescript) · [Good to know](#good-to-know)
 
 ## Install
 
 ```bash
 npm install uni-state-storage
 ```
+
+## Version support
+
+Zero dependencies and no native code. It runs anywhere that supports ES2020. Minimum = oldest setup that works. Maximum = the setup it is built and tested with.
+
+| Tool / Platform | Minimum (basic support) | Maximum (latest tested) |
+| --- | --- | --- |
+| Node.js | 18 (`engines.node >=18`) | 24 (any 22+ works) |
+| npm | 9.x (bundled with Node 18) | 10.x or newer (bundled with Node) |
+| nvm (Node Version Manager) | any — e.g. `nvm install 18` | any — e.g. `nvm install 22` |
+| Build target | ES2020 | ES2020 |
+| TypeScript (optional) | 4.7 | 5.9.3 |
+| `@react-native-async-storage/async-storage` (React Native only, optional) | 1.17.0 | latest |
+| React Native (optional) | any version supported by AsyncStorage 1.17+ | latest |
+| Build / test tools (dev only) | tsup 9, vitest 5 | tsup 9.0.0, vitest 5.1.1 |
+| Browsers (web) | any with `localStorage` and ES2020 (Chrome 80+, Safari 14+, Firefox 74+) | latest |
+
+Use nvm to switch Node versions per project:
+
+```sh
+nvm install 22
+nvm use 22
+node -v && npm -v
+```
+
+> There are no Gradle, Android SDK or Xcode requirements from this package. Those versions are set by your React Native app and by AsyncStorage.
 
 ## How to use it: two files
 

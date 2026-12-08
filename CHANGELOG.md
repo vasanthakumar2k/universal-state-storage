@@ -6,6 +6,9 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Docs
+- Added a Version support table to the README.
+
 ### Changed
 - Package renamed from `swiftstate` to `uni-state-storage`.
 
